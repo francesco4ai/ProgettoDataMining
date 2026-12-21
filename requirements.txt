@@ -1,0 +1,22 @@
+# Dipendenze per eseguire main.ipynb.
+# Sono le versioni con cui il notebook è stato eseguito e verificato (Python 3.12).
+# Python supportato: 3.10 - 3.12 (numpy 1.26 non è disponibile per Python 3.13).
+
+# Analisi dei dati
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.1
+
+# Visualizzazione
+matplotlib==3.10.1
+seaborn==0.13.2
+plotly==7.2.0
+
+# Machine learning
+scikit-learn==1.6.1
+imbalanced-learn==0.13.0
+
+# Esecuzione del notebook
+notebook==7.4.5
+ipykernel==6.30.1
+nbformat==5.10.4
