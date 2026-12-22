@@ -1,5 +1,7 @@
 # Classificazione di fumatori e non fumatori a partire da parametri biometrici
 
+**Italiano** | [English](README.en.md)
+
 Progetto per il corso di **Data Mining** del Corso di Laurea Magistrale in **Ingegneria Informatica** dell'**Università della Calabria** (Dipartimento di Ingegneria Informatica, Modellistica, Elettronica e Sistemistica, DIMES), anno accademico 2021/2022.
 
 **Autori:** Simone Amirato, Francesco De Luca
